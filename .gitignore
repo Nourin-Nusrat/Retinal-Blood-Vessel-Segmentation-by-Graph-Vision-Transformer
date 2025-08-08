@@ -205,3 +205,9 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+save_models/
+outputs/
+DRIVE/
+images/
+new_data/
+*.png
