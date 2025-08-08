@@ -6,7 +6,7 @@ import torchvision.transforms as transforms
 from PIL import Image
 from datasets import data_processing as dp
 
-base_dir = "/home/cse/Documents/NP/nourin/copy/DRIVE"
+base_dir = "/home/cse/Documents/NP/nourin/Retinal-Blood-Vessel-Segmentation-by-Graph-Vision-Transformer/DRIVE"
 batch_size = 4
 
 

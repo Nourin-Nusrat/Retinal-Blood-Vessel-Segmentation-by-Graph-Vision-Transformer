@@ -62,7 +62,7 @@ def augment_data(images, masks, save_path, augment=True):
             index += 1
 
 if __name__ == "__main__":
-    base_dir = "/home/cse/Documents/NP/nourin/copy/DRIVE"
+    base_dir = "/home/cse/Documents/NP/nourin/Retinal-Blood-Vessel-Segmentation-by-Graph-Vision-Transformer/DRIVE"
     
     train_dir = os.path.join(base_dir, "training")
     train_img_dir = os.path.join(train_dir, "images")
@@ -75,11 +75,11 @@ if __name__ == "__main__":
     input_img_paths, target_img_paths = dp.get_image_paths(img_dir = train_img_dir, mask_dir=train_mask_dir, img_ext="tif", mask_ext="gif")
     test_img_paths, test_mask_paths = dp.get_image_paths(img_dir = test_img_dir, mask_dir=test_mask_dir, img_ext="tif", mask_ext="tif")
 
-    create_dir("/home/cse/Documents/NP/nourin/copy/DRIVE/training/aug_images")
-    create_dir("/home/cse/Documents/NP/nourin/copy/DRIVE/training/aug_1st_manual")
-    create_dir("/home/cse/Documents/NP/nourin/copy/DRIVE/test/aug_images")
-    create_dir("/home/cse/Documents/NP/nourin/copy/DRIVE/test/aug_1st_manual")
+    create_dir("/home/cse/Documents/NP/nourin/Retinal-Blood-Vessel-Segmentation-by-Graph-Vision-Transformer/DRIVE/training/aug_images")
+    create_dir("/home/cse/Documents/NP/nourin/Retinal-Blood-Vessel-Segmentation-by-Graph-Vision-Transformer/DRIVE/training/aug_1st_manual")
+    create_dir("/home/cse/Documents/NP/nourin/Retinal-Blood-Vessel-Segmentation-by-Graph-Vision-Transformer/DRIVE/test/aug_images")
+    create_dir("/home/cse/Documents/NP/nourin/Retinal-Blood-Vessel-Segmentation-by-Graph-Vision-Transformer/DRIVE/test/aug_1st_manual")
 
 
-    augment_data(input_img_paths, target_img_paths, "/home/cse/Documents/NP/nourin/copy/DRIVE/training", augment=True)
-    augment_data(test_img_paths, test_mask_paths, "/home/cse/Documents/NP/nourin/copy/DRIVE/test", augment=False)
+    augment_data(input_img_paths, target_img_paths, "/home/cse/Documents/NP/nourin/Retinal-Blood-Vessel-Segmentation-by-Graph-Vision-Transformer/DRIVE/training", augment=True)
+    augment_data(test_img_paths, test_mask_paths, "/home/cse/Documents/NP/nourin/Retinal-Blood-Vessel-Segmentation-by-Graph-Vision-Transformer/DRIVE/test", augment=False)
